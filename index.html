@@ -31,13 +31,18 @@ td.cell-P select{background:#dbeafe;color:#174ea6}td.cell-S select{background:#f
 footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
 @media(max-width:600px){.panel{padding:12px}.actions button{flex:1 1 140px}.staff-row{gap:5px}}
 @media print{
- @page{size:landscape;margin:9mm}
+ @page{size:A3 landscape;margin:10mm}
  body{background:white;font-size:10px}header{background:white!important;color:#111;padding:0 0 10px}header p{color:#333}
  main{padding:0}.wrap{max-width:none;padding:0}.panel{box-shadow:none;border:0;padding:5px 0;margin:0 0 8px}
  .no-print,footer{display:none!important}.table-wrap{overflow:visible;border:1px solid #888}
  table{min-width:0;width:100%;page-break-inside:auto}thead{display:table-header-group}tr{page-break-inside:avoid}
  th,td{padding:4px;font-size:8px;border-color:#999}th:first-child,td:first-child{position:static;min-width:90px}
- td select{appearance:none;border:0;padding:0;min-width:0;font-size:8px;background:transparent!important;color:#111!important}
+ td select{appearance:none;border:0;padding:0;min-width:0;font-size:10px;font-weight:700;background:transparent!important;color:inherit!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ td.cell-P select{background:#dbeafe!important;color:#174ea6!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ td.cell-S select{background:#ffedd5!important;color:#9a4d00!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ td.cell-PS select{background:#f3e8ff!important;color:#7136a4!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ td.cell-M select{background:#dcfce7!important;color:#166534!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ td.cell-L select{background:#991b1b!important;color:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
  .tag{border:1px solid #aaa}
 }
 </style>
@@ -63,7 +68,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:12px}
 <div class="no-print">
 <h2>3. Kalender jadwal kerja</h2>
 <div class="legend">
- <span class="tag P">P · Pagi</span><span class="tag S">S · Siang</span><span class="tag PS">Ps · Pulang Sore</span><span class="tag M">M · Malam (19.00–07.00)</span><span class="tag L">L · Libur</span>
+ <span class="tag P">P · Pagi</span><span class="tag S">S · Siang</span><span class="tag PS">Ps · Pagi Siang</span><span class="tag M">M · Malam (19.00–07.00)</span><span class="tag L">L · Libur</span>
 </div>
 <div class="actions">
  <button id="generate">Buat jadwal otomatis</button>
